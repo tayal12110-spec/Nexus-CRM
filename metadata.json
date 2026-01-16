@@ -1,0 +1,7 @@
+{
+  "name": "NexusCRM",
+  "description": "A modern, AI-powered CRM platform featuring intelligent call logging, sales pipeline management, and an AI Sales Coach powered by Gemini Live API. Includes subscription management and Supabase-ready architecture.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
